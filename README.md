@@ -1,6 +1,10 @@
 # OpenNerve-Implantable-Pulse-Generator
 Source files for the OpenNerve implantable pulse generator (IPG), charger, and user interface software
 
+## Open source hardware certification
+
+On December 9, 2026, the OpenNerve Implantable Pulse Generator (version 2.0) received open source hardware certification from the Open Source Hardware Association (OSHWA), UID **US002886**. [View the certification record](https://certification.oshwa.org/us002886.html).
+
 ## Overview
 <img width="215" height="167" alt="image" src="https://github.com/user-attachments/assets/124067fc-942d-4503-9161-75e3edae0d8b" />
 
